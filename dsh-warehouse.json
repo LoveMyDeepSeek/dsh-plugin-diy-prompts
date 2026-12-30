@@ -1,0 +1,17 @@
+{
+  "name": "@xie/diy-prompts",
+  "id": "dsh-plugin-diy-prompts",
+  "version": "1.0.0",
+  "displayName": "Custom Prompts",
+  "description": "Set additional prompts for DeepSeek Harness from the Web UI, at global, working-directory, and per-session scopes.",
+  "features": [
+    "Web UI settings for global, directory, and session prompts",
+    "Longest-path directory matching with inheritance",
+    "Optional combine-all matching prompts mode",
+    "Bundled runtime dependencies; no network access required"
+  ],
+  "platforms": ["win32", "darwin", "linux", "android"],
+  "architectures": ["x64", "arm64"],
+  "dsh": ">=0.4.0-rc.1",
+  "assetPrefix": "xie-diy-prompts-"
+}
