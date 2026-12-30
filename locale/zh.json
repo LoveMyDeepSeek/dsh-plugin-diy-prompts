@@ -1,0 +1,36 @@
+{
+  "meta": {
+    "title": "自定义提示词",
+    "description": "通过界面设置全局提示词、工作目录提示词和单个会话提示词。默认按会话 > 目录 > 全局取最匹配的一条；可开启共存模式，将全局、目录、会话提示词全部合并。",
+    "detail": "docs/DETAIL.zh.md"
+  },
+  "uiPrompts": {
+    "nav": "提示词设置",
+    "title": "提示词设置",
+    "subtitle": "按会话、工作目录或全局配置模型收到的附加提示词。",
+    "global": "全局提示词",
+    "globalHelp": "没有匹配到会话或目录提示词时使用。",
+    "directories": "工作目录提示词",
+    "directoryHelp": "使用最长路径匹配；子目录会继承上级目录的提示词。",
+    "sessions": "会话提示词",
+    "sessionHelp": "按会话 ID 设置，优先级最高。",
+    "path": "工作目录",
+    "prompt": "提示词",
+    "addDirectory": "添加目录",
+    "addSession": "添加会话",
+    "remove": "移除",
+    "save": "保存",
+    "saved": "已保存",
+    "saving": "保存中…",
+    "reset": "还原",
+    "empty": "暂无配置",
+    "sessionButton": "提示词",
+    "sessionPanel": "会话提示词",
+    "sessionOverride": "覆盖此会话的提示词",
+    "useGlobal": "不覆盖（使用全局或目录提示词）",
+    "close": "关闭",
+    "saveFailed": "保存失败，请重试。",
+    "loadFailed": "读取配置失败，请重试。",
+    "needSession": "打开一个会话后再设置会话提示词。"
+  }
+}
