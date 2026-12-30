@@ -1,0 +1,3 @@
+- insert:
+    - id: dsh-plugin-diy-prompts
+      name: '@xie/diy-prompts'
