@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="300" viewBox="0 0 640 300">
+  <rect width="640" height="300" rx="20" fill="#f3f5f9"/>
+  <rect x="36" y="36" width="568" height="228" rx="16" fill="#ffffff" stroke="#c6d0dc" stroke-width="2"/>
+  <rect x="36" y="36" width="132" height="228" rx="16" fill="#eef2f7"/>
+  <rect x="56" y="62" width="92" height="10" rx="5" fill="#b6c2d0"/>
+  <rect x="56" y="94" width="76" height="26" rx="8" fill="#dbe7f5"/>
+  <rect x="70" y="103" width="48" height="8" rx="4" fill="#247bbf"/>
+  <rect x="196" y="58" width="180" height="12" rx="6" fill="#aeb9c7"/>
+  <rect x="196" y="86" width="360" height="40" rx="10" fill="#f8fafc" stroke="#c6d0dc" stroke-width="2"/>
+  <rect x="208" y="98" width="150" height="6" rx="3" fill="#8fa0b4"/>
+  <rect x="196" y="142" width="180" height="10" rx="5" fill="#aeb9c7"/>
+  <rect x="196" y="166" width="284" height="34" rx="9" fill="#f8fafc" stroke="#c6d0dc" stroke-width="2"/>
+  <rect x="208" y="177" width="112" height="6" rx="3" fill="#8fa0b4"/>
+  <rect x="196" y="214" width="180" height="10" rx="5" fill="#aeb9c7"/>
+  <rect x="196" y="236" width="244" height="16" rx="8" fill="#247bbf"/>
+  <rect x="272" y="242" width="92" height="5" rx="2.5" fill="#ffffff"/>
+</svg>
