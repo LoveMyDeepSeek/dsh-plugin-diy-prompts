@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Custom prompts",
+    "description": "Set a global prompt, prompts for working directories, and prompts for individual sessions from the UI. By default only the most specific match applies; enable coexist mode to combine the global, directory, and session prompts.",
+    "detail": "docs/DETAIL.md"
+  }
+}
